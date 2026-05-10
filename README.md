@@ -14,4 +14,4 @@ Este proyecto es un ejemplo para aprender a usar Git y GitHub.
 
 ## Contribuir
 
-Las contribucionnes son bienvenidas. Abre un Pull Request con tus cambios.
+Las contribuciones son bienvenidas. Abre un Pull Request con tus cambios.
